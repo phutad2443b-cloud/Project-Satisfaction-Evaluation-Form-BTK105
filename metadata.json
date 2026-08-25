@@ -1,0 +1,6 @@
+{
+  "name": "ระบบประเมินความพึงพอใจ โรงเรียนบ้านตลาดเขตมิตรภาพที่ 105",
+  "description": "ระบบประเมินความพึงพอใจโครงการ โรงเรียนบ้านตลาดเขตมิตรภาพที่ 105 พร้อม Dashboard เชิงลึก กราฟเปรียบเทียบกลุ่มผู้ประเมิน แนวโน้มคะแนน และเชื่อมต่อ Google Sheets / Apps Script",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
